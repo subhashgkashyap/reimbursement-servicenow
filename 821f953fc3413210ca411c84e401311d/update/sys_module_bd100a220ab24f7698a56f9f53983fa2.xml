@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:a1ca5118-3778-49a6-b17c-f4606d22f366",
+  "metadata": {
+    "timestamp": "2025-11-13T08:41:45.322Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.0.2",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-1072120-reimbursemen",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-1072120-reimbursemen@1.0.0?sys_scope_id=821f953fc3413210ca411c84e401311d",
+      "description": "[BUILD AGENT GENERATED]:  Application for managing employee expense reimbursements with React UI interface",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-1072120-reimbursemen@1.0.0?sys_scope_id=821f953fc3413210ca411c84e401311d"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-1072120-reimbursemen@1.0.0?sys_scope_id=821f953fc3413210ca411c84e401311d"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1072120_reimburs/x-1072120-reimbursemen/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-13 08:45:28</sys_created_on>
+        <sys_id>bd100a220ab24f7698a56f9f53983fa2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1072120_reimburs/x-1072120-reimbursemen/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Reimbursemen" source="x_1072120_reimburs">821f953fc3413210ca411c84e401311d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Reimbursemen">821f953fc3413210ca411c84e401311d</sys_scope>
+        <sys_update_name>sys_module_bd100a220ab24f7698a56f9f53983fa2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-13 08:45:28</sys_updated_on>
+    </sys_module>
+</record_update>

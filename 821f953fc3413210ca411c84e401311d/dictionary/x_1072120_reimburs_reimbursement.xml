@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1f1121fbc3413210ca411c84e4013148" label="Reimbursement" max_length="40" name="x_1072120_reimburs_reimbursement" type="collection">
+        <element attributes="encode_utf8=false" label="Approved By" max_length="32" name="approved_by" read_only="true" reference="sys_user" type="reference"/>
+        <element label="Amount" mandatory="true" max_length="20" name="amount" type="decimal"/>
+        <element attributes="encode_utf8=false" label="Employee" mandatory="true" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Submitted Date" max_length="40" name="submitted_date" read_only="true" type="glide_date"/>
+        <element label="Receipt Attached" max_length="40" name="receipt_attached" type="boolean"/>
+        <element choice="1" label="Category" mandatory="true" max_length="40" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Travel" sequence="0" value="travel"/>
+                <element inactive_on_update="false" label="Other" sequence="4" value="other"/>
+                <element inactive_on_update="false" label="Meals" sequence="1" value="meals"/>
+                <element inactive_on_update="false" label="Office Supplies" sequence="2" value="office_supplies"/>
+                <element inactive_on_update="false" label="Training" sequence="3" value="training"/>
+            </choice>
+        </element>
+        <element choice="3" default="draft" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="3" value="rejected"/>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+                <element inactive_on_update="false" label="Paid" sequence="4" value="paid"/>
+                <element inactive_on_update="false" label="Submitted" sequence="1" value="submitted"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Expense Date" mandatory="true" max_length="40" name="expense_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Description" mandatory="true" max_length="255" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Approved Date" max_length="40" name="approved_date" read_only="true" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" read_only="true" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Approval Comments" max_length="500" name="approval_comments" type="string"/>
+        <index name="index">
+            <element name="approved_by"/>
+        </index>
+        <index name="index2">
+            <element name="employee"/>
+        </index>
+    </element>
+</database>
